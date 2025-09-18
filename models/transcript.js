@@ -1,11 +1,10 @@
-const mongoose = require("mongoose");
+const mongoose = require('mongoose');
 
-const TranscriptSchema = new mongoose.Schema({
+const transcriptSchema = new mongoose.Schema({
   filename: { type: String, required: true },
   transcript: { type: String, required: true },
-  createdAt: { type: Date, default: Date.now },
+  createdAt: { type: Date, default: Date.now }
 });
 
-// ✅ Prevent OverwriteModelError on hot reloads / multiple imports
-module.exports =
-  mongoose.models.Transcript || mongoose.model("Transcript", TranscriptSchema);
+// ✅ lowercase model name
+module.exports = mongoose.models.transcript || mongoose.model('transcript', transcriptSchema);
