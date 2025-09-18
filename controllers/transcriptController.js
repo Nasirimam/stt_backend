@@ -1,5 +1,5 @@
 const fs = require("fs");
-const Transcript = require("../models/Transcript");
+const Transcript = require("../models/Transcript.js");
 const { transcribeAudio } = require("../utils/assemblyAI");
 
 exports.uploadAndTranscribe = async (req, res) => {
