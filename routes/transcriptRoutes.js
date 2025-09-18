@@ -3,7 +3,7 @@ const router = express.Router();
 const multer = require("multer");
 const upload = multer({ dest: "uploads/" });
 const { uploadAndTranscribe } = require("../controllers/transcriptController");
-const Transcript = require("../models/Transcript"); // Import your model
+const Transcript = require("../models/transcript"); // Import your model
 
 // POST: Upload audio and transcribe
 router.post("/upload", upload.single("audio"), uploadAndTranscribe);
